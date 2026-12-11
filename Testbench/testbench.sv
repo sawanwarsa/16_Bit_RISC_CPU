@@ -1,0 +1,13 @@
+`timescale 1ns/1ps
+//`include "program_cournter_tb.v"
+//`include "instruction_memory_tb.v"
+//`include "instruction_register_tb.v"
+//`include "instruction_decoder_tb.v"
+//`include "register_file_tb.v"
+//`include "immediate_generator_tb.v"
+//`include "alu_tb.v"
+//`include "data_memory_tb.v"
+//`include "control_unit_tb.v"
+//`include "interm_reg_mux_tb.v"
+//`include "datapath_tb.v"
+`include "cpu_top_tb.v"
