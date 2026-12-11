@@ -1,0 +1,35 @@
+
+# Simulation generated directories
+work/
+qrun.out/
+Output/
+transcript/
+
+# Questa / ModelSim generated files
+vsim.wlf
+modelsim.ini
+*.wlf
+*.vcd
+
+# Compiled simulation files
+*.vo
+*.vho
+*.cf
+*.wlf
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs generated outside Results
+*.log
